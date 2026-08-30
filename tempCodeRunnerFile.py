@@ -1,0 +1,1 @@
+font=ctk.CTkFont(family="Inter", size=14)

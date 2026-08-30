@@ -19,6 +19,8 @@ Um aplicativo desktop simples para baixar vídeos ou áudio (MP3) do YouTube, co
 
 Não precisa ter Python instalado. Vá até a aba [Releases](../../releases) deste repositório, baixe o `.zip` da versão mais recente, extraia e execute o `.exe`.
 
+> ⚠️ Ao executar, o Windows pode exibir um aviso do SmartScreen dizendo que o app não é reconhecido. Isso é normal para aplicativos independentes sem certificado de assinatura pago — o código-fonte está disponível neste repositório para quem quiser conferir. Para executar, clique em **"Mais informações"** → **"Executar assim mesmo"**.
+
 ### Opção 2 — Rodar via código-fonte
 
 Pré-requisitos:
